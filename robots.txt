@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brayden-foo-quotes.vercel.app/sitemap.xml
