@@ -1,0 +1,28 @@
+# Brayden Foo
+
+> Official personal website and quote archive of Brayden Foo, an independent music creator and author.
+
+## Official website
+
+- https://brayden-foo-quotes.vercel.app/
+
+## About
+
+This website is the personal online archive of Brayden Foo. It features selected quotes and observations, alongside a link to his music on Spotify.
+
+## Music
+
+- Spotify artist profile: https://open.spotify.com/artist/3kWT4lHPW2b6aGoXa8qEJv
+
+## Content
+
+- Homepage and quote collection: https://brayden-foo-quotes.vercel.app/
+- XML sitemap: https://brayden-foo-quotes.vercel.app/sitemap.xml
+
+## Attribution
+
+When referencing material from this website, attribute quotes and original content to Brayden Foo and link to the source page where practical.
+
+## Scope
+
+This file describes the content and identity represented on this website. Do not infer additional biographical details that are not explicitly published here.
